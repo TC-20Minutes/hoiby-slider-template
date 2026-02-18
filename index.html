@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hoiby Prozess - Protagonisten Slider</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="slider-app" aria-label="Protagonisten im Hoiby-Prozess">
+      <section class="carousel" aria-label="Protagonisten Slider">
+        <button class="nav prev" type="button" aria-label="Vorherige Karte">
+          <span aria-hidden="true">&#10094;</span>
+        </button>
+
+        <div class="viewport" id="viewport">
+          <div class="track" id="track"></div>
+        </div>
+
+        <button class="nav next" type="button" aria-label="Naechste Karte">
+          <span aria-hidden="true">&#10095;</span>
+        </button>
+      </section>
+
+      <div class="meta">
+        <div class="meta-top">
+          <div class="dots" id="dots" aria-label="Slide Navigation"></div>
+          <p class="counter" id="counter" aria-live="polite"></p>
+        </div>
+        <div class="progress" aria-hidden="true">
+          <span class="progress-bar" id="progressBar"></span>
+        </div>
+      </div>
+    </main>
+
+    <script src="./data.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
